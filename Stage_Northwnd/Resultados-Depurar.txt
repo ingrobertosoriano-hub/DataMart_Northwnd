@@ -1,0 +1,107 @@
+﻿Iniciando el paquete SSIS 'C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DataMartMaster.dtsx'.
+Ejecutando ExecutePackageTask: C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DimEmpleado.dtsx
+Información: 0x4004300A en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de validación.
+Advertencia: 0x80049304 en DF Dim Empleado, SSIS.Pipeline: Advertencia: no se pudo abrir la memoria compartida global para comunicar con la DLL de rendimiento; los contadores de rendimiento del flujo de datos no están disponibles. Para resolver este problema, ejecute el paquete como administrador o en la consola del sistema.
+Información: 0x40043006 en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de preparación de la ejecución.
+Información: 0x40043007 en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de ejecución previa.
+Información: 0x4004300C en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de ejecución.
+Información: 0x40043008 en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de ejecución posterior.
+Información: 0x4004300B en DF Dim Empleado, SSIS.Pipeline: "Destino DM Empleados" escribió 0 filas.
+Información: 0x40043009 en DF Dim Empleado, SSIS.Pipeline: Se está iniciando la fase de limpieza.
+Ejecutando ExecutePackageTask: C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DimCategoria.dtsx
+Información: 0x4004300A en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x40043006 en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de preparación de la ejecución.
+Información: 0x40043007 en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de ejecución previa.
+Información: 0x4004300C en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de ejecución.
+Información: 0x40043008 en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de ejecución posterior.
+Información: 0x4004300B en DF Dim Categoria, SSIS.Pipeline: "Destino DataMart Categoria" escribió 0 filas.
+Información: 0x40043009 en DF Dim Categoria, SSIS.Pipeline: Se está iniciando la fase de limpieza.
+Ejecutando ExecutePackageTask: C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DimProducto.dtsx
+Información: 0x4004300A en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x40043006 en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de preparación de la ejecución.
+Información: 0x40043007 en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de ejecución previa.
+Información: 0x400490F4 en DF Dim Producto, Búsqueda [15]: Búsqueda ha almacenado en la caché 8 filas.
+Información: 0x400490F5 en DF Dim Producto, Búsqueda [15]: Búsqueda ha almacenado en la caché un total de 8 filas.
+Información: 0x40209340 en DF Dim Producto, Búsqueda [15]: El número de filas únicas agregadas a la memoria caché es 8.
+Información: 0x402090E2 en DF Dim Producto, Búsqueda [15]: Búsqueda procesó 8 filas en la caché. El tiempo de procesamiento fue de 0.031 segundos. La caché utilizó 320 bytes de memoria .
+Información: 0x400490F4 en DF Dim Producto, Búsqueda 1 [38]: Búsqueda 1 ha almacenado en la caché 8 filas.
+Información: 0x400490F5 en DF Dim Producto, Búsqueda 1 [38]: Búsqueda 1 ha almacenado en la caché un total de 8 filas.
+Información: 0x40209340 en DF Dim Producto, Búsqueda 1 [38]: El número de filas únicas agregadas a la memoria caché es 8.
+Información: 0x402090E2 en DF Dim Producto, Búsqueda 1 [38]: Búsqueda 1 procesó 8 filas en la caché. El tiempo de procesamiento fue de 0.001 segundos. La caché utilizó 320 bytes de memoria .
+Información: 0x4004300C en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de ejecución.
+Información: 0x40043008 en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de ejecución posterior.
+Información: 0x4004300B en DF Dim Producto, SSIS.Pipeline: "Destino DataMart Product" escribió 0 filas.
+Información: 0x40043009 en DF Dim Producto, SSIS.Pipeline: Se está iniciando la fase de limpieza.
+Ejecutando ExecutePackageTask: C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DimCliente.dtsx
+Información: 0x4004300A en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x40043006 en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de preparación de la ejecución.
+Información: 0x40043007 en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de ejecución previa.
+Información: 0x4004300C en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de ejecución.
+Información: 0x40043008 en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de ejecución posterior.
+Información: 0x4004300B en DF Dim Cliente, SSIS.Pipeline: "Destino DataMart Dim Cliente" escribió 0 filas.
+Información: 0x40043009 en DF Dim Cliente, SSIS.Pipeline: Se está iniciando la fase de limpieza.
+Ejecutando ExecutePackageTask: C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DimTiempo.dtsx
+Información: 0x4004300A en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de validación.
+Advertencia: 0x80047076 en DF Dim Tiempo, SSIS.Pipeline: La columna de salida "Tiempo_Comentarios" (51) de la salida "Salida de combinación de mezcla" (30) y el componente "Combinación de mezcla" (6) no se utilizará posteriormente en la tarea Flujo de datos. Si se quita esta columna de salida que no se utiliza, se aumentará el rendimiento de la tarea Flujo de datos.
+Advertencia: 0x80047076 en DF Dim Tiempo, SSIS.Pipeline: La columna de salida "StageMD5" (59) de la salida "Salida de combinación de mezcla" (30) y el componente "Combinación de mezcla" (6) no se utilizará posteriormente en la tarea Flujo de datos. Si se quita esta columna de salida que no se utiliza, se aumentará el rendimiento de la tarea Flujo de datos.
+Advertencia: 0x80047076 en DF Dim Tiempo, SSIS.Pipeline: La columna de salida "Tiempo_Skey" (75) de la salida "Salida de origen de OLE DB" (74) y el componente "DataMart DimTime" (63) no se utilizará posteriormente en la tarea Flujo de datos. Si se quita esta columna de salida que no se utiliza, se aumentará el rendimiento de la tarea Flujo de datos.
+Información: 0x40043006 en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de preparación de la ejecución.
+Información: 0x40043007 en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de ejecución previa.
+Información: 0x4004300C en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de ejecución.
+Información: 0x40043008 en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de ejecución posterior.
+Información: 0x4004300B en DF Dim Tiempo, SSIS.Pipeline: "Destino DataMart Dim Tiempo" escribió 0 filas.
+Información: 0x40043009 en DF Dim Tiempo, SSIS.Pipeline: Se está iniciando la fase de limpieza.
+Ejecutando ExecutePackageTask: C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\FactVentas.dtsx
+Información: 0x4004300A en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x4004300A en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de validación.
+Información: 0x40043006 en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de preparación de la ejecución.
+Información: 0x40043007 en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de ejecución previa.
+Información: 0x400490F4 en DF Fact Ventas, Registros Mod DimProducto [302]: Registros Mod DimProducto ha almacenado en la caché 77 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Mod DimProducto [302]: Registros Mod DimProducto ha almacenado en la caché un total de 77 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Mod DimProducto [302]: El número de filas únicas agregadas a la memoria caché es 77.
+Información: 0x402090E2 en DF Fact Ventas, Registros Mod DimProducto [302]: Registros Mod DimProducto procesó 77 filas en la caché. El tiempo de procesamiento fue de 0.016 segundos. La caché utilizó 3080 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Mod DimTiempo [325]: Registros Mod DimTiempo ha almacenado en la caché 480 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Mod DimTiempo [325]: Registros Mod DimTiempo ha almacenado en la caché un total de 480 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Mod DimTiempo [325]: El número de filas únicas agregadas a la memoria caché es 480.
+Información: 0x402090E2 en DF Fact Ventas, Registros Mod DimTiempo [325]: Registros Mod DimTiempo procesó 480 filas en la caché. El tiempo de procesamiento fue de 0.001 segundos. La caché utilizó 19200 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Nuevos DimProd [394]: Registros Nuevos DimProd ha almacenado en la caché 77 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Nuevos DimProd [394]: Registros Nuevos DimProd ha almacenado en la caché un total de 77 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Nuevos DimProd [394]: El número de filas únicas agregadas a la memoria caché es 77.
+Información: 0x402090E2 en DF Fact Ventas, Registros Nuevos DimProd [394]: Registros Nuevos DimProd procesó 77 filas en la caché. El tiempo de procesamiento fue de 0.016 segundos. La caché utilizó 3080 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Nuevos DimCliente [348]: Registros Nuevos DimCliente ha almacenado en la caché 91 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Nuevos DimCliente [348]: Registros Nuevos DimCliente ha almacenado en la caché un total de 91 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Nuevos DimCliente [348]: El número de filas únicas agregadas a la memoria caché es 91.
+Información: 0x402090E2 en DF Fact Ventas, Registros Nuevos DimCliente [348]: Registros Nuevos DimCliente procesó 91 filas en la caché. El tiempo de procesamiento fue de 0.015 segundos. La caché utilizó 3640 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Nuevos DimEmpleado [371]: Registros Nuevos DimEmpleado ha almacenado en la caché 9 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Nuevos DimEmpleado [371]: Registros Nuevos DimEmpleado ha almacenado en la caché un total de 9 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Nuevos DimEmpleado [371]: El número de filas únicas agregadas a la memoria caché es 9.
+Información: 0x402090E2 en DF Fact Ventas, Registros Nuevos DimEmpleado [371]: Registros Nuevos DimEmpleado procesó 9 filas en la caché. El tiempo de procesamiento fue de 0.001 segundos. La caché utilizó 360 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Mod DimCliente [256]: Registros Mod DimCliente ha almacenado en la caché 91 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Mod DimCliente [256]: Registros Mod DimCliente ha almacenado en la caché un total de 91 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Mod DimCliente [256]: El número de filas únicas agregadas a la memoria caché es 91.
+Información: 0x402090E2 en DF Fact Ventas, Registros Mod DimCliente [256]: Registros Mod DimCliente procesó 91 filas en la caché. El tiempo de procesamiento fue de 0.015 segundos. La caché utilizó 3640 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Mod DimEmpleado [279]: Registros Mod DimEmpleado ha almacenado en la caché 9 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Mod DimEmpleado [279]: Registros Mod DimEmpleado ha almacenado en la caché un total de 9 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Mod DimEmpleado [279]: El número de filas únicas agregadas a la memoria caché es 9.
+Información: 0x402090E2 en DF Fact Ventas, Registros Mod DimEmpleado [279]: Registros Mod DimEmpleado procesó 9 filas en la caché. El tiempo de procesamiento fue de 0.015 segundos. La caché utilizó 360 bytes de memoria .
+Información: 0x400490F4 en DF Fact Ventas, Registros Nuevos DimTiempo [417]: Registros Nuevos DimTiempo ha almacenado en la caché 480 filas.
+Información: 0x400490F5 en DF Fact Ventas, Registros Nuevos DimTiempo [417]: Registros Nuevos DimTiempo ha almacenado en la caché un total de 480 filas.
+Información: 0x40209340 en DF Fact Ventas, Registros Nuevos DimTiempo [417]: El número de filas únicas agregadas a la memoria caché es 480.
+Información: 0x402090E2 en DF Fact Ventas, Registros Nuevos DimTiempo [417]: Registros Nuevos DimTiempo procesó 480 filas en la caché. El tiempo de procesamiento fue de 0.016 segundos. La caché utilizó 19200 bytes de memoria .
+Información: 0x4004300C en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de ejecución.
+Información: 0x40043008 en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de ejecución posterior.
+Información: 0x4004300B en DF Fact Ventas, SSIS.Pipeline: "Destino Fact Ventas" escribió 0 filas.
+Información: 0x40043009 en DF Fact Ventas, SSIS.Pipeline: Se está iniciando la fase de limpieza.
+Paquete SSIS 'C:\Users\roberto.soriano\source\repos\DataMart_Northwnd\Data_Mart_Northwnd\DataMartMaster.dtsx' finalizado: Correcto.
+El programa '[13564] DtsDebugHost.exe: DTS' terminó con código 0 (0x0).
